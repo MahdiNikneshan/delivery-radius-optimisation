@@ -1,0 +1,67 @@
+{
+  "cost_curve": {
+    "base": 1.6158609114557265,
+    "per_km": 0.3748207783526506,
+    "per_km2": 0.03529382260388566
+  },
+  "cost_model_error": {
+    "mae_curve": 0.4752895608755641,
+    "mae_flat_average": 1.5954277725032089
+  },
+  "break_even_km": 6.447872156473569,
+  "current_radius_km": 10.0,
+  "minimum_radius_km": 5.75,
+  "scenarios": {
+    "current": {
+      "coverage": 0.9950172967635332,
+      "orders_per_day": 5970.103780581199,
+      "avg_km": 5.166781480450514,
+      "cost_per_order": 4.715308127015061,
+      "contribution_per_day": 4684.691917498727,
+      "orders_over_capacity": 901.3077246428513
+    },
+    "smaller_radius": {
+      "coverage": 0.9574599638220365,
+      "orders_per_day": 5744.7597829322185,
+      "avg_km": 3.493555560788018,
+      "cost_per_order": 3.4301883922154723,
+      "contribution_per_day": 11890.570482646828,
+      "orders_over_capacity": 853.3390842105923
+    },
+    "optimised": {
+      "coverage": 0.9574599638220367,
+      "orders_per_day": 5744.75978293222,
+      "avg_km": 2.179247960992586,
+      "cost_per_order": 2.657138226429283,
+      "contribution_per_day": 16331.557985244419,
+      "orders_over_capacity": 1.7053025658242404e-13
+    }
+  },
+  "store_radius_km": {
+    "min": 2.181055818466403,
+    "50%": 4.087244314436413,
+    "max": 5.713889576287291
+  },
+  "stores_at_capacity": 10,
+  "max_capacity_value": 1.4040157568043772,
+  "test": {
+    "true_effect": -1.2851197347995886,
+    "effect": -1.245451488763104,
+    "ci_low": -1.3435348277879933,
+    "ci_high": -1.1473681497382149,
+    "p_value": 0.0001999600079984003,
+    "matched": {
+      "false_positive_rate": 0.046,
+      "power": 1.0,
+      "ci_coverage": 0.954,
+      "avg_ci_half_width": 0.0817190491426521
+    },
+    "unmatched": {
+      "false_positive_rate": 0.046,
+      "power": 1.0,
+      "ci_coverage": 0.954,
+      "avg_ci_half_width": 0.09474891254198352
+    },
+    "power_for_0.05_effect": 0.215
+  }
+}
